@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>隐私政策 — Mesh Walkie</title>
+<meta name="description" content="隐私政策 — Mesh Walkie: Voice walkie-talkie for LoRa mesh">
+<link rel="stylesheet" href="../estilos.css">
+</head>
+<body>
+<div class="wrap">
+<div class="top"><a class="logo" href="../index.html">Mesh Walkie<span></span></a><nav class="langs" aria-label="语言"><a href="../en/privacy.html" hreflang="en">English</a><a href="../es/privacy.html" hreflang="es">Español</a><a href="../fr/privacy.html" hreflang="fr">Français</a><a href="../de/privacy.html" hreflang="de">Deutsch</a><a href="../pt/privacy.html" hreflang="pt-PT">Português (PT)</a><a href="../pt-br/privacy.html" hreflang="pt-BR">Português (BR)</a><a href="../zh/privacy.html" hreflang="zh-CN" class="on">中文</a></nav></div>
+<h1>隐私政策</h1>
+<p class="meta">最后更新: 2026年12月11日</p>
+<p>本政策说明 <strong>Nasib Fahim Fernández</strong>（西班牙）（“开发者”、“我们”）在你使用 <strong>Mesh Walkie</strong>（“本应用”）时如何处理信息。本应用是一款按键通话应用，可将你的语音转换为文字消息，并通过蓝牙发送到你自己的兼容 Meshtastic® 的 LoRa 节点。我们遵守欧盟第 2016/679 号条例（<strong>GDPR</strong>）及其他适用的数据保护法律。</p>
+<div class="box"><p><strong>简而言之：</strong>Mesh Walkie 不会收集、发送或向我们分享任何个人数据。没有账号、没有广告、没有分析，也没有联网权限。你的消息通过无线电从你的节点发送给同一频道的人，其余一切都保留在你的手机上。</p><p><span class="label">开发者及数据控制者</span><br>Nasib Fahim Fernández (España / Spain)</p><p><span class="label">联系方式</span><br><a href="mailto:nas.craftsman@gmail.com">nas.craftsman@gmail.com</a></p></div>
+<h2>1. 保存在你手机上的数据</h2>
+<p>本应用仅在手机的私有存储中保存以下内容，我们从不接收。</p>
+<table><tr><th>类别</th><th>数据</th><th>来源</th></tr>
+<tr><td>消息记录</td><td>你各频道收发消息的文字、发送节点名称和时间（最多保留最近 1000 条）</td><td>你的节点 / 你</td></tr>
+<tr><td>设置</td><td>所选频道、已保存的节点（蓝牙地址和名称）、静音、语音、语速、音调和语音类型</td><td>由你选择</td></tr></table>
+<p>你的节点配置（频道、密钥、LoRa、位置、用户名）保存在节点本身，而不在我们这里。本应用只在你要求时读取或修改它。</p>
+<h2>2. 麦克风和语音识别</h2>
+<p>只有在你按住通话按钮时才会使用麦克风。音频会交给你手机的语音识别服务（通常是 Google 的）转换为文字；本应用不会保存或发送录音。该服务可能在设备上处理音频，也可能根据你的手机和语言设置在其服务器上处理，适用其自身的隐私政策（<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>）。识别出的文字会显示给你并发送到你的节点。</p>
+<h2>3. 通过无线电发送的消息</h2>
+<p>松开按钮后，文字通过蓝牙发送到你的节点，由节点在所选频道上通过 LoRa 无线电发出。网络中任何拥有该频道密钥的人都能读取它，以及你的节点名称。频道加密由你的节点完成；使用默认密钥的频道是公开的。如果你的节点或其他节点使用 MQTT，消息也可能经过互联网；这在节点中设置，而不是在本应用中。请勿发送敏感信息。</p>
+<h2>4. 语音朗读</h2>
+<p>收到的消息由你手机的文字转语音引擎朗读。部分语音可能需要联网；这由该引擎管理，而不是本应用。</p>
+<h2>5. 权限</h2>
+<table><tr><th>权限</th><th>用途</th></tr>
+<tr><td>附近的设备（蓝牙）</td><td>查找并连接你的节点。不使用位置信息</td></tr>
+<tr><td>麦克风</td><td>按住按钮时口述消息</td></tr>
+<tr><td>通知、前台服务和保持唤醒</td><td>连接期间保持与节点的连接，并在锁屏时朗读新消息</td></tr>
+<tr><td>开机启动</td><td>手机重启后重新连接已保存的节点</td></tr>
+<tr><td>振动</td><td>按钮的触感反馈</td></tr></table>
+<p>本应用不请求联网、位置、相机、通讯录或文件权限。</p>
+<h2>6. Android 备份</h2>
+<p>如果开启了 Android 备份，Android 可能会将本应用的设置（不含消息记录）加密保存到你自己的 Google 账号中。我们无法访问。你可以在设备设置中关闭。</p>
+<h2>7. 第三方</h2>
+<p>本应用不包含任何广告、分析、跟踪或社交媒体 SDK，我们不会向任何人出售或分享数据。</p>
+<h2>8. 保留与删除</h2>
+<p>你的数据会保留在手机上，直到你删除或卸载本应用。已经通过无线电发出的消息可能留在他人的设备和节点上，我们无法控制。</p>
+<h2>9. 你的权利</h2>
+<p>由于我们不持有你的任何个人数据，我们这边没有可查阅、更正或删除的内容。你仍可随时联系我们；如果你在欧盟，也可以向你所在地的数据保护机构投诉（西班牙为 AEPD：<a href="https://www.aepd.es">www.aepd.es</a>）。</p>
+<h2>10. 儿童</h2>
+<p>本应用面向普通大众，不针对 13 岁以下儿童。</p>
+<h2>11. 变更</h2>
+<p>如果我们修改本政策，将在本页面发布新版本并注明新日期。</p>
+<h2>12. 联系方式</h2>
+<p><a href="mailto:nas.craftsman@gmail.com">nas.craftsman@gmail.com</a></p>
+<div class="docs"><a href="terms.html">使用条款与法律声明</a></div>
+<div class="foot">© 2026 Mesh Walkie · Nasib Fahim Fernández · <a href="../index.html">法律信息</a></div>
+</div>
+</body>
+</html>

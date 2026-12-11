@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Datenschutzerklärung — Mesh Walkie</title>
+<meta name="description" content="Datenschutzerklärung — Mesh Walkie: Voice walkie-talkie for LoRa mesh">
+<link rel="stylesheet" href="../estilos.css">
+</head>
+<body>
+<div class="wrap">
+<div class="top"><a class="logo" href="../index.html">Mesh Walkie<span></span></a><nav class="langs" aria-label="Sprache"><a href="../en/privacy.html" hreflang="en">English</a><a href="../es/privacy.html" hreflang="es">Español</a><a href="../fr/privacy.html" hreflang="fr">Français</a><a href="../de/privacy.html" hreflang="de" class="on">Deutsch</a><a href="../pt/privacy.html" hreflang="pt-PT">Português (PT)</a><a href="../pt-br/privacy.html" hreflang="pt-BR">Português (BR)</a><a href="../zh/privacy.html" hreflang="zh-CN">中文</a></nav></div>
+<h1>Datenschutzerklärung</h1>
+<p class="meta">Zuletzt aktualisiert: 11. Dezember 2026</p>
+<p>Diese Erklärung beschreibt, wie <strong>Nasib Fahim Fernández</strong> (Spanien) (der „Entwickler“, „wir“) mit Informationen umgeht, wenn du <strong>Mesh Walkie</strong> (die „App“) nutzt – eine Push-to-Talk-App, die deine Stimme in Textnachrichten umwandelt und sie per Bluetooth an deinen eigenen Meshtastic®-kompatiblen LoRa-Knoten sendet. Wir halten die Verordnung (EU) 2016/679 (<strong>DSGVO</strong>) und alle weiteren geltenden Datenschutzgesetze ein.</p>
+<div class="box"><p><strong>Kurz gesagt:</strong> Mesh Walkie erhebt, sendet oder teilt keine personenbezogenen Daten mit uns. Kein Konto, keine Werbung, keine Analyse und keine Internetberechtigung. Deine Nachrichten gehen per Funk von deinem Knoten an die Personen in deinem Kanal, alles andere bleibt auf deinem Handy.</p><p><span class="label">Entwickler und Verantwortlicher</span><br>Nasib Fahim Fernández (España / Spain)</p><p><span class="label">Kontakt</span><br><a href="mailto:nas.craftsman@gmail.com">nas.craftsman@gmail.com</a></p></div>
+<h2>1. Auf deinem Handy gespeicherte Daten</h2>
+<p>Die App speichert Folgendes nur in ihrem privaten Speicher auf deinem Handy. Wir erhalten es nie.</p>
+<table><tr><th>Kategorie</th><th>Daten</th><th>Herkunft</th></tr>
+<tr><td>Nachrichtenverlauf</td><td>Text der in deinen Kanälen empfangenen und gesendeten Nachrichten, Name des sendenden Knotens und Uhrzeit (bis zu den letzten 1.000)</td><td>Dein Knoten / du</td></tr>
+<tr><td>Einstellungen</td><td>Gewählter Kanal, gespeicherter Knoten (Bluetooth-Adresse und Name), Stummschaltung, Stimme, Geschwindigkeit, Tonhöhe und Stimmtyp</td><td>Von dir gewählt</td></tr></table>
+<p>Die Konfiguration deines Knotens (Kanäle, Schlüssel, LoRa, Position, Benutzername) ist im Knoten selbst gespeichert, nicht bei uns. Die App liest und ändert sie nur, wenn du es möchtest.</p>
+<h2>2. Mikrofon und Spracherkennung</h2>
+<p>Das Mikrofon wird nur verwendet, solange du die Sprechtaste gedrückt hältst. Der Ton geht an den Spracherkennungsdienst deines Handys (meist den von Google), um ihn in Text umzuwandeln; die App speichert oder sendet keine Aufnahmen. Dieser Dienst kann den Ton auf dem Gerät oder – je nach Handy und Spracheinstellungen – auf seinen Servern verarbeiten, gemäß seiner eigenen Datenschutzerklärung (<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>). Der erkannte Text wird dir angezeigt und an deinen Knoten gesendet.</p>
+<h2>3. Per Funk gesendete Nachrichten</h2>
+<p>Wenn du die Taste loslässt, wird der Text per Bluetooth an deinen Knoten gesendet, der ihn per LoRa-Funk im gewählten Kanal überträgt. Jeder im Mesh, der den Schlüssel dieses Kanals hat, kann ihn zusammen mit dem Namen deines Knotens lesen. Die Verschlüsselung übernimmt dein Knoten; ein Kanal mit dem Standardschlüssel ist öffentlich. Wenn dein Knoten oder andere Knoten MQTT nutzen, können Nachrichten auch über das Internet laufen; das wird in den Knoten eingestellt, nicht in der App. Sende keine sensiblen Informationen.</p>
+<h2>4. Vorlesen</h2>
+<p>Empfangene Nachrichten werden mit der Sprachausgabe deines Handys vorgelesen. Manche Stimmen brauchen Internet; das regelt diese Sprachausgabe, nicht die App.</p>
+<h2>5. Berechtigungen</h2>
+<table><tr><th>Berechtigung</th><th>Wofür</th></tr>
+<tr><td>Geräte in der Nähe (Bluetooth)</td><td>Deinen Knoten finden und verbinden. Der Standort wird nicht verwendet</td></tr>
+<tr><td>Mikrofon</td><td>Eine Nachricht diktieren, solange du die Taste hältst</td></tr>
+<tr><td>Benachrichtigungen, Vordergrunddienst und Aktiv halten</td><td>Die Verbindung zu deinem Knoten halten und neue Nachrichten bei gesperrtem Bildschirm vorlesen, solange du verbunden bist</td></tr>
+<tr><td>Start beim Hochfahren</td><td>Nach einem Neustart wieder mit deinem gespeicherten Knoten verbinden</td></tr>
+<tr><td>Vibration</td><td>Haptisches Feedback der Taste</td></tr></table>
+<p>Die App fordert keinen Zugriff auf Internet, Standort, Kamera, Kontakte oder Dateien an.</p>
+<h2>6. Android-Sicherung</h2>
+<p>Wenn die Android-Sicherung aktiviert ist, kann Android die Einstellungen der App (nicht den Nachrichtenverlauf) verschlüsselt in deinem eigenen Google-Konto sichern. Wir haben keinen Zugriff darauf. Du kannst sie in den Geräteeinstellungen deaktivieren.</p>
+<h2>7. Dritte</h2>
+<p>Die App enthält keine Werbe-, Analyse-, Tracking- oder Social-Media-SDKs, und wir verkaufen oder teilen keine Daten.</p>
+<h2>8. Speicherdauer und Löschung</h2>
+<p>Deine Daten bleiben auf deinem Handy, bis du sie löschst oder die App deinstallierst. Bereits per Funk gesendete Nachrichten können auf Geräten und Knoten anderer Personen bleiben, die wir nicht kontrollieren.</p>
+<h2>9. Deine Rechte</h2>
+<p>Da wir keine deiner personenbezogenen Daten haben, gibt es bei uns nichts einzusehen, zu berichtigen oder zu löschen. Du kannst uns trotzdem jederzeit schreiben und dich in der EU bei deiner Datenschutzbehörde beschweren (in Spanien bei der AEPD: <a href="https://www.aepd.es">www.aepd.es</a>).</p>
+<h2>10. Kinder</h2>
+<p>Die App richtet sich an ein allgemeines Publikum und nicht an Kinder unter 13 Jahren.</p>
+<h2>11. Änderungen</h2>
+<p>Wenn wir diese Erklärung ändern, veröffentlichen wir die neue Fassung auf dieser Seite mit neuem Datum.</p>
+<h2>12. Kontakt</h2>
+<p><a href="mailto:nas.craftsman@gmail.com">nas.craftsman@gmail.com</a></p>
+<div class="docs"><a href="terms.html">Nutzungsbedingungen und Impressum</a></div>
+<div class="foot">© 2026 Mesh Walkie · Nasib Fahim Fernández · <a href="../index.html">Rechtliches</a></div>
+</div>
+</body>
+</html>

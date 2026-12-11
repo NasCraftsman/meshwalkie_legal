@@ -1,6 +1,6 @@
 # meshwalkie_legal
 
-Política de privacidad y términos de uso de **Mesh Walkie: Voice walkie-talkie for LoRa mesh** (español e inglés), publicados con GitHub Pages.
+Política de privacidad y términos de uso de **Mesh Walkie: Voice walkie-talkie for LoRa mesh** (7 idiomas), publicados con GitHub Pages.
 
 - Privacidad (Play Console): https://nascraftsman.github.io/meshwalkie_legal/privacy.html
 - Términos: https://nascraftsman.github.io/meshwalkie_legal/terms.html

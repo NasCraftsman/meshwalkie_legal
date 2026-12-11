@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Política de privacidade — Mesh Walkie</title>
+<meta name="description" content="Política de privacidade — Mesh Walkie: Voice walkie-talkie for LoRa mesh">
+<link rel="stylesheet" href="../estilos.css">
+</head>
+<body>
+<div class="wrap">
+<div class="top"><a class="logo" href="../index.html">Mesh Walkie<span></span></a><nav class="langs" aria-label="Idioma"><a href="../en/privacy.html" hreflang="en">English</a><a href="../es/privacy.html" hreflang="es">Español</a><a href="../fr/privacy.html" hreflang="fr">Français</a><a href="../de/privacy.html" hreflang="de">Deutsch</a><a href="../pt/privacy.html" hreflang="pt-PT">Português (PT)</a><a href="../pt-br/privacy.html" hreflang="pt-BR" class="on">Português (BR)</a><a href="../zh/privacy.html" hreflang="zh-CN">中文</a></nav></div>
+<h1>Política de privacidade</h1>
+<p class="meta">Última atualização: 11 de dezembro de 2026</p>
+<p>Esta Política explica como <strong>Nasib Fahim Fernández</strong> (Espanha) (o “Desenvolvedor”, “nós”) trata as informações quando você usa o <strong>Mesh Walkie</strong> (o “App”), um app de apertar para falar que converte sua voz em mensagens de texto e as envia por Bluetooth para o seu próprio nó LoRa compatível com Meshtastic®. Cumprimos o Regulamento (UE) 2016/679 (<strong>GDPR</strong>), a LGPD e as demais leis de proteção de dados aplicáveis.</p>
+<div class="box"><p><strong>Resumindo:</strong> o Mesh Walkie não coleta, envia nem compartilha conosco nenhum dado pessoal. Não tem conta, anúncios, análises nem permissão de internet. Suas mensagens viajam por rádio do seu nó para quem está no seu canal, e todo o resto fica no seu celular.</p><p><span class="label">Desenvolvedor e controlador dos dados</span><br>Nasib Fahim Fernández (España / Spain)</p><p><span class="label">Contato</span><br><a href="mailto:nas.craftsman@gmail.com">nas.craftsman@gmail.com</a></p></div>
+<h2>1. Dados salvos no seu celular</h2>
+<p>O App salva o seguinte apenas no armazenamento privado do seu celular. Nós nunca recebemos esses dados.</p>
+<table><tr><th>Categoria</th><th>Dados</th><th>Origem</th></tr>
+<tr><td>Histórico de mensagens</td><td>Texto das mensagens recebidas e enviadas nos seus canais, nome do nó que enviou e horário (até as últimas 1.000)</td><td>Seu nó / você</td></tr>
+<tr><td>Configurações</td><td>Canal escolhido, nó salvo (endereço Bluetooth e nome), silêncio, voz, velocidade, tom e tipo de voz</td><td>Escolhidas por você</td></tr></table>
+<p>A configuração do seu nó (canais, chaves, LoRa, posição, nome de usuário) fica salva no próprio nó, não com a gente. O App só a lê e altera quando você pede.</p>
+<h2>2. Microfone e reconhecimento de voz</h2>
+<p>O microfone só é usado enquanto você mantém pressionado o botão de falar. O áudio vai para o serviço de reconhecimento de voz do seu celular (normalmente o do Google) para virar texto; o App não salva nem envia gravações. Esse serviço pode processar o áudio no aparelho ou, dependendo do celular e das configurações de idioma, nos servidores dele, conforme a política de privacidade dele (<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>). O texto reconhecido é mostrado a você e enviado ao seu nó.</p>
+<h2>3. Mensagens enviadas por rádio</h2>
+<p>Quando você solta o botão, o texto é enviado por Bluetooth ao seu nó, que o transmite por rádio LoRa no canal escolhido. Qualquer pessoa da rede que tenha a chave desse canal pode lê-lo, junto com o nome do seu nó. A criptografia do canal é feita pelo seu nó; um canal com a chave padrão é público. Se o seu nó ou outros nós usarem MQTT, as mensagens também podem passar pela internet; isso é configurado nos nós, não no App. Não envie informações sensíveis.</p>
+<h2>4. Leitura em voz alta</h2>
+<p>As mensagens recebidas são lidas com o mecanismo de conversão de texto em voz do seu celular. Algumas vozes podem precisar de internet; isso é gerenciado por esse mecanismo, não pelo App.</p>
+<h2>5. Permissões</h2>
+<table><tr><th>Permissão</th><th>Para que serve</th></tr>
+<tr><td>Dispositivos próximos (Bluetooth)</td><td>Encontrar seu nó e se conectar a ele. A localização não é usada</td></tr>
+<tr><td>Microfone</td><td>Ditar uma mensagem enquanto você segura o botão</td></tr>
+<tr><td>Notificações, serviço em primeiro plano e manter ativo</td><td>Manter a conexão com seu nó e ler as mensagens novas com a tela bloqueada, enquanto você está conectado</td></tr>
+<tr><td>Iniciar com o sistema</td><td>Reconectar ao seu nó salvo quando o celular reinicia</td></tr>
+<tr><td>Vibração</td><td>Resposta tátil do botão</td></tr></table>
+<p>O App não pede acesso à internet, localização, câmera, contatos nem arquivos.</p>
+<h2>6. Backup do Android</h2>
+<p>Se o backup do Android estiver ativado, o Android pode incluir as configurações do App (não o histórico de mensagens) no seu backup pessoal, criptografado na sua própria conta Google. Não temos acesso a ele. Você pode desativá-lo nas configurações do aparelho.</p>
+<h2>7. Terceiros</h2>
+<p>O App não inclui SDKs de publicidade, análise, rastreamento ou redes sociais, e não vendemos nem compartilhamos dados com ninguém.</p>
+<h2>8. Retenção e exclusão</h2>
+<p>Seus dados ficam no seu celular até você apagá-los ou desinstalar o App. Mensagens já transmitidas por rádio podem permanecer em aparelhos e nós de outras pessoas, que não controlamos.</p>
+<h2>9. Seus direitos</h2>
+<p>Como não temos nenhum dado pessoal seu, não há nada que possamos consultar, corrigir ou excluir do nosso lado. Mesmo assim, você pode entrar em contato com qualquer dúvida e, se estiver na UE, apresentar uma reclamação à sua autoridade de proteção de dados (na Espanha, a AEPD: <a href="https://www.aepd.es">www.aepd.es</a>); no Brasil, à ANPD.</p>
+<h2>10. Crianças</h2>
+<p>O App é destinado ao público em geral e não é direcionado a menores de 13 anos.</p>
+<h2>11. Alterações</h2>
+<p>Se alterarmos esta Política, publicaremos a nova versão nesta página com uma nova data.</p>
+<h2>12. Contato</h2>
+<p><a href="mailto:nas.craftsman@gmail.com">nas.craftsman@gmail.com</a></p>
+<div class="docs"><a href="terms.html">Termos de uso e aviso legal</a></div>
+<div class="foot">© 2026 Mesh Walkie · Nasib Fahim Fernández · <a href="../index.html">Informações legais</a></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Politique de confidentialité — Mesh Walkie</title>
+<meta name="description" content="Politique de confidentialité — Mesh Walkie: Voice walkie-talkie for LoRa mesh">
+<link rel="stylesheet" href="../estilos.css">
+</head>
+<body>
+<div class="wrap">
+<div class="top"><a class="logo" href="../index.html">Mesh Walkie<span></span></a><nav class="langs" aria-label="Langue"><a href="../en/privacy.html" hreflang="en">English</a><a href="../es/privacy.html" hreflang="es">Español</a><a href="../fr/privacy.html" hreflang="fr" class="on">Français</a><a href="../de/privacy.html" hreflang="de">Deutsch</a><a href="../pt/privacy.html" hreflang="pt-PT">Português (PT)</a><a href="../pt-br/privacy.html" hreflang="pt-BR">Português (BR)</a><a href="../zh/privacy.html" hreflang="zh-CN">中文</a></nav></div>
+<h1>Politique de confidentialité</h1>
+<p class="meta">Dernière mise à jour: 11 décembre 2026</p>
+<p>Cette Politique explique comment <strong>Nasib Fahim Fernández</strong> (Espagne) (le « Développeur », « nous ») traite les informations lorsque tu utilises <strong>Mesh Walkie</strong> (l’« Application »), une application push-to-talk qui transforme ta voix en messages texte et les envoie par Bluetooth à ton propre nœud LoRa compatible Meshtastic®. Nous respectons le Règlement (UE) 2016/679 (<strong>RGPD</strong>) et les autres lois applicables en matière de protection des données.</p>
+<div class="box"><p><strong>En bref :</strong> Mesh Walkie ne collecte, n’envoie ni ne nous transmet aucune donnée personnelle. Pas de compte, pas de publicité, pas d’analyse ni d’autorisation internet. Tes messages voyagent par radio de ton nœud vers les personnes de ton canal, et tout le reste reste sur ton téléphone.</p><p><span class="label">Développeur et responsable du traitement</span><br>Nasib Fahim Fernández (España / Spain)</p><p><span class="label">Contact</span><br><a href="mailto:nas.craftsman@gmail.com">nas.craftsman@gmail.com</a></p></div>
+<h2>1. Données enregistrées sur ton téléphone</h2>
+<p>L’Application enregistre les éléments suivants uniquement dans son stockage privé sur ton téléphone. Nous ne les recevons jamais.</p>
+<table><tr><th>Catégorie</th><th>Données</th><th>Origine</th></tr>
+<tr><td>Historique des messages</td><td>Texte des messages reçus et envoyés sur tes canaux, nom du nœud expéditeur et heure (jusqu’aux 1 000 derniers)</td><td>Ton nœud / toi</td></tr>
+<tr><td>Réglages</td><td>Canal choisi, nœud enregistré (adresse Bluetooth et nom), silence, voix, vitesse, tonalité et type de voix</td><td>Choisis par toi</td></tr></table>
+<p>La configuration de ton nœud (canaux, clés, LoRa, position, nom d’utilisateur) est enregistrée dans le nœud lui-même, pas chez nous. L’Application ne la lit et ne la modifie que lorsque tu le demandes.</p>
+<h2>2. Micro et reconnaissance vocale</h2>
+<p>Le micro n’est utilisé que lorsque tu maintiens le bouton pour parler. L’audio est transmis au service de reconnaissance vocale de ton téléphone (généralement celui de Google) pour le convertir en texte ; l’Application n’enregistre ni n’envoie d’enregistrements. Ce service peut traiter l’audio sur l’appareil ou, selon ton téléphone et tes réglages de langue, sur ses serveurs, selon sa propre politique de confidentialité (<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>). Le texte reconnu t’est affiché et envoyé à ton nœud.</p>
+<h2>3. Messages envoyés par radio</h2>
+<p>Quand tu relâches le bouton, le texte est envoyé par Bluetooth à ton nœud, qui le transmet par radio LoRa sur le canal choisi. Toute personne du réseau maillé qui possède la clé de ce canal peut le lire, avec le nom de ton nœud. Le chiffrement du canal est assuré par ton nœud ; un canal avec la clé par défaut est public. Si ton nœud ou d’autres nœuds utilisent MQTT, les messages peuvent aussi passer par internet ; cela se configure dans les nœuds, pas dans l’Application. N’envoie pas d’informations sensibles.</p>
+<h2>4. Lecture à voix haute</h2>
+<p>Les messages reçus sont lus avec le moteur de synthèse vocale de ton téléphone. Certaines voix peuvent nécessiter internet ; c’est géré par ce moteur, pas par l’Application.</p>
+<h2>5. Autorisations</h2>
+<table><tr><th>Autorisation</th><th>À quoi elle sert</th></tr>
+<tr><td>Appareils à proximité (Bluetooth)</td><td>Trouver ton nœud et t’y connecter. La localisation n’est pas utilisée</td></tr>
+<tr><td>Micro</td><td>Dicter un message pendant que tu maintiens le bouton</td></tr>
+<tr><td>Notifications, service au premier plan et maintien actif</td><td>Garder la connexion avec ton nœud et lire les nouveaux messages écran verrouillé, tant que tu es connecté</td></tr>
+<tr><td>Lancement au démarrage</td><td>Se reconnecter à ton nœud enregistré au redémarrage du téléphone</td></tr>
+<tr><td>Vibration</td><td>Retour tactile du bouton</td></tr></table>
+<p>L’Application ne demande pas l’accès à internet, à la localisation, à l’appareil photo, aux contacts ni aux fichiers.</p>
+<h2>6. Sauvegarde Android</h2>
+<p>Si la sauvegarde Android est activée, Android peut inclure les réglages de l’Application (pas l’historique des messages) dans ta sauvegarde personnelle, chiffrée dans ton propre compte Google. Nous n’y avons pas accès. Tu peux la désactiver dans les réglages de ton appareil.</p>
+<h2>7. Tiers</h2>
+<p>L’Application ne contient aucun SDK de publicité, d’analyse, de suivi ou de réseaux sociaux, et nous ne vendons ni ne partageons de données avec qui que ce soit.</p>
+<h2>8. Conservation et suppression</h2>
+<p>Tes données restent sur ton téléphone jusqu’à ce que tu les supprimes ou désinstalles l’Application. Les messages déjà transmis par radio peuvent rester sur les appareils et nœuds d’autres personnes, que nous ne contrôlons pas.</p>
+<h2>9. Tes droits</h2>
+<p>Comme nous ne détenons aucune de tes données personnelles, nous n’avons rien à consulter, corriger ou supprimer de notre côté. Tu peux néanmoins nous écrire pour toute question et, si tu es dans l’UE, introduire une réclamation auprès de ton autorité de protection des données (en France, la CNIL : <a href="https://www.cnil.fr">www.cnil.fr</a> ; en Espagne, l’AEPD : <a href="https://www.aepd.es">www.aepd.es</a>).</p>
+<h2>10. Enfants</h2>
+<p>L’Application s’adresse au grand public et ne vise pas les enfants de moins de 13 ans.</p>
+<h2>11. Modifications</h2>
+<p>Si nous modifions cette Politique, nous publierons la nouvelle version sur cette page avec une nouvelle date.</p>
+<h2>12. Contact</h2>
+<p><a href="mailto:nas.craftsman@gmail.com">nas.craftsman@gmail.com</a></p>
+<div class="docs"><a href="terms.html">Conditions d’utilisation et mentions légales</a></div>
+<div class="foot">© 2026 Mesh Walkie · Nasib Fahim Fernández · <a href="../index.html">Mentions légales</a></div>
+</div>
+</body>
+</html>
