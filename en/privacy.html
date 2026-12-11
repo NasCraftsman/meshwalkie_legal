@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Mesh Walkie</title>
+<meta name="description" content="Privacy Policy — Mesh Walkie: Voice walkie-talkie for LoRa mesh">
+<link rel="stylesheet" href="../estilos.css">
+</head>
+<body>
+<div class="wrap">
+<div class="top"><a class="logo" href="../index.html">Mesh Walkie<span></span></a><nav class="langs" aria-label="Language"><a href="../en/privacy.html" hreflang="en" class="on">English</a><a href="../es/privacy.html" hreflang="es">Español</a></nav></div>
+<h1>Privacy Policy</h1>
+<p class="meta">Last updated: 11 December 2026</p>
+<p>This Policy explains how <strong>Nasib Fahim Fernández</strong> (Spain) (the “Developer”, “we”) handles information when you use <strong>Mesh Walkie</strong> (the “App”), a push-to-talk app that turns your voice into text messages and sends them through your own Meshtastic®-compatible LoRa node over Bluetooth. We comply with Regulation (EU) 2016/679 (<strong>GDPR</strong>) and other applicable data protection laws.</p>
+<div class="box"><p><strong>In short:</strong> Mesh Walkie does not collect, send or share any personal data with us. It has no account, no ads, no analytics and no internet permission. Your messages travel by radio from your node to the people on your channel, and everything else stays on your phone.</p><p><span class="label">Developer and data controller</span><br>Nasib Fahim Fernández (España / Spain)</p><p><span class="label">Contact</span><br><a href="mailto:CORREO_PENDIENTE@example.com">CORREO_PENDIENTE@example.com</a></p></div>
+<h2>1. Data stored on your phone</h2>
+<p>The App saves the following only in its private storage on your phone. We never receive it.</p>
+<table><tr><th>Category</th><th>Data</th><th>Source</th></tr>
+<tr><td>Message history</td><td>Text of the messages received and sent on your channels, sender's node name and time (up to the last 1,000)</td><td>Your node / you</td></tr>
+<tr><td>Settings</td><td>Selected channel, saved node (Bluetooth address and name), mute, voice, speed, pitch and voice type</td><td>Chosen by you</td></tr></table>
+<p>The configuration of your node (channels, keys, LoRa, position, user name) is stored in the node itself, not by us. The App only reads and changes it when you ask it to.</p>
+<h2>2. Microphone and speech recognition</h2>
+<p>The microphone is only used while you hold the push-to-talk button. The audio is passed to your phone's speech recognition service (usually Google's) to turn it into text; the App does not save or send recordings. That service may process the audio on the device or, depending on your phone and language settings, on its own servers under its own privacy policy (<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>). The recognised text is shown to you and sent to your node.</p>
+<h2>3. Messages sent over the radio</h2>
+<p>When you release the button, the text is sent over Bluetooth to your node, which transmits it by LoRa radio on the selected channel. Anyone in the mesh who has that channel's key can read it, together with your node's name. Channel encryption is done by your node; a channel with the default key is public. If your node or other nodes in the mesh use MQTT, messages may also travel over the internet; this is configured in the nodes, not in the App. Do not send sensitive information.</p>
+<h2>4. Voice output</h2>
+<p>Messages you receive are read aloud with your phone's text-to-speech engine. Some voices may need the internet to work; this is managed by that engine, not by the App.</p>
+<h2>5. Permissions</h2>
+<table><tr><th>Permission</th><th>What it is for</th></tr>
+<tr><td>Nearby devices (Bluetooth)</td><td>Find your node and connect to it. Location is not used</td></tr>
+<tr><td>Microphone</td><td>Dictate a message while you hold the button</td></tr>
+<tr><td>Notifications, foreground service and keep awake</td><td>Keep the connection with your node and read new messages aloud with the screen locked, while you are connected</td></tr>
+<tr><td>Start at boot</td><td>Reconnect to your saved node when the phone restarts</td></tr>
+<tr><td>Vibration</td><td>Haptic feedback on the button</td></tr></table>
+<p>The App does not request internet, location, camera, contacts or file access.</p>
+<h2>6. Android backup</h2>
+<p>If Android backup is on, Android may include the App's settings (not the message history) in your personal backup, stored encrypted in your own Google account. We cannot access it. You can turn it off in your device settings.</p>
+<h2>7. Third parties</h2>
+<p>The App contains no advertising, analytics, tracking or social media SDKs, and we do not sell or share data with anyone.</p>
+<h2>8. Retention and deletion</h2>
+<p>Your data stays on your phone until you delete it or uninstall the App, which removes it. Messages already transmitted by radio may remain on other people's devices and nodes, which we do not control.</p>
+<h2>9. Your rights</h2>
+<p>Because we do not hold any of your personal data, there is nothing for us to access, correct or delete on our side. You can still contact us with any question and, if you are in the EU, lodge a complaint with your data protection authority (in Spain, the AEPD: <a href="https://www.aepd.es">www.aepd.es</a>).</p>
+<h2>10. Children</h2>
+<p>The App is intended for a general audience and is not directed at children under 13.</p>
+<h2>11. Changes</h2>
+<p>If we change this Policy, we will publish the new version on this page with a new date.</p>
+<h2>12. Contact</h2>
+<p><a href="mailto:CORREO_PENDIENTE@example.com">CORREO_PENDIENTE@example.com</a></p>
+<div class="docs"><a href="terms.html">Terms of Use and Legal Notice</a></div>
+<div class="foot">© 2026 Mesh Walkie · Nasib Fahim Fernández · <a href="../index.html">Legal</a></div>
+</div>
+</body>
+</html>
