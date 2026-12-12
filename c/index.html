@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Mesh Walkie · Canales</title>
+<link rel="stylesheet" href="../estilos.css">
+<style>
+.big{display:block;text-align:center;font-family:"Bebas Neue",sans-serif;font-size:26px;letter-spacing:.03em;text-decoration:none;border-radius:999px;padding:12px 18px;margin:12px 0;border:1.5px solid var(--brand);color:var(--brand)}
+.big.fill{background:var(--brand);color:var(--bg)}
+button.big{width:100%;background:transparent;cursor:pointer}
+#nada{display:none}
+</style>
+</head>
+<body>
+<!-- Enlace de canales de Mesh Walkie: abre solo Mesh Walkie o Google Play. Las claves van detrás del "#": el navegador nunca las envía
+     al servidor; esta página solo las pasa a la app instalada en el móvil. -->
+<div class="wrap">
+<div class="top"><span class="logo">Mesh Walkie<span></span></span></div>
+<div id="hay">
+  <h1 id="t">Canales para tu walkie</h1>
+  <p id="d">Alguien te ha invitado a su canal de Mesh Walkie. Conecta tu nodo y abre el enlace en la app.</p>
+  <a class="big fill" id="abrir" href="#">Abrir en Mesh Walkie</a>
+  <a class="big" id="play" href="https://play.google.com/store/apps/details?id=com.meshwalkie.app">Instalar Mesh Walkie</a>
+  <button class="big" id="copiar" type="button">Copiar el enlace</button>
+  <div class="box"><p id="aviso">Este enlace lleva las claves del canal. Quien lo tenga puede escuchar y hablar en él: compártelo solo con tu grupo.</p>
+</div>
+</div>
+<p id="nada">Este enlace está incompleto. Pide que te lo vuelvan a enviar.</p>
+<div class="foot"><a href="../index.html">Mesh Walkie</a> · app independiente, sin relación con Meshtastic LLC.</div>
+</div>
+<script>
+(function () {
+  var e = location.hash.slice(1);
+  if (!/^[A-Za-z0-9_-]{8,2000}$/.test(e)) {
+    document.getElementById('hay').style.display = 'none';
+    document.getElementById('nada').style.display = 'block';
+    return;
+  }
+  var T = {
+    en: ['Channels for your walkie', 'Someone invited you to their Mesh Walkie channel. Connect your node and open the link in the app.', 'Open in Mesh Walkie', 'Install Mesh Walkie', 'Copy the link', 'This link carries the channel keys. Anyone who has it can listen and talk on it: share it only with your group.', 'Link copied'],
+    es: ['Canales para tu walkie', 'Alguien te ha invitado a su canal de Mesh Walkie. Conecta tu nodo y abre el enlace en la app.', 'Abrir en Mesh Walkie', 'Instalar Mesh Walkie', 'Copiar el enlace', 'Este enlace lleva las claves del canal. Quien lo tenga puede escuchar y hablar en él: compártelo solo con tu grupo.', 'Enlace copiado'],
+    fr: ['Des canaux pour ton talkie', 'Quelqu’un t’invite sur son canal Mesh Walkie. Connecte ton nœud et ouvre le lien dans l’app.', 'Ouvrir dans Mesh Walkie', 'Installer Mesh Walkie', 'Copier le lien', 'Ce lien contient les clés du canal. Qui l’a peut écouter et parler : partage-le seulement avec ton groupe.', 'Lien copié'],
+    de: ['Kanäle für dein Walkie', 'Jemand lädt dich in seinen Mesh-Walkie-Kanal ein. Verbinde deinen Knoten und öffne den Link in der App.', 'In Mesh Walkie öffnen', 'Mesh Walkie installieren', 'Link kopieren', 'Dieser Link enthält die Kanalschlüssel. Wer ihn hat, kann mithören und sprechen: Teile ihn nur mit deiner Gruppe.', 'Link kopiert'],
+    'pt-br': ['Canais para o seu walkie', 'Alguém convidou você para o canal dele no Mesh Walkie. Conecte seu nó e abra o link no app.', 'Abrir no Mesh Walkie', 'Instalar o Mesh Walkie', 'Copiar o link', 'Este link leva as chaves do canal. Quem o tiver pode ouvir e falar nele: compartilhe só com o seu grupo.', 'Link copiado'],
+    pt: ['Canais para o seu walkie', 'Alguém convidou-o para o canal dele no Mesh Walkie. Ligue o seu nó e abra a ligação na app.', 'Abrir no Mesh Walkie', 'Instalar o Mesh Walkie', 'Copiar a ligação', 'Esta ligação leva as chaves do canal. Quem a tiver pode ouvir e falar nele: partilhe-a só com o seu grupo.', 'Ligação copiada'],
+    zh: ['你的对讲机频道', '有人邀请你加入他的 Mesh Walkie 频道。请连接你的节点，然后在应用中打开此链接。', '在 Mesh Walkie 中打开', '安装 Mesh Walkie', '复制链接', '此链接包含频道密钥。拥有它的人都可以收听和通话：只分享给你的小组。', '链接已复制']
+  };
+  var l = (navigator.language || 'en').toLowerCase();
+  var k = l === 'pt-br' ? 'pt-br' : l.slice(0, 2);
+  var s = T[k] || T.en;
+  document.documentElement.lang = k;
+  ['t', 'd', 'abrir', 'play', 'copiar', 'aviso'].forEach(function (id, i) { document.getElementById(id).textContent = s[i]; });
+  var play = 'https://play.google.com/store/apps/details?id=com.meshwalkie.app';
+  var app = 'intent://canal?e=' + e + '#Intent;scheme=meshwalkie;package=com.meshwalkie.app;S.browser_fallback_url=' + encodeURIComponent(play) + ';end';
+  document.getElementById('abrir').href = /Android/i.test(navigator.userAgent) ? app : play;
+  document.getElementById('copiar').onclick = function () {
+    var b = this;
+    navigator.clipboard.writeText(location.href).then(function () { b.textContent = s[6]; });
+  };
+  if (/Android/i.test(navigator.userAgent)) location.href = app;
+})();
+</script>
+</body>
+</html>
